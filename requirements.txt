@@ -1,0 +1,17 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scikit-image
+opencv-python
+Pillow
+tqdm
+tensorflow==2.21.0
+tensorflowjs==4.22.0
+h5py
+protobuf
+keras
+
+# Optional (only required if running in Google Colab):
+# google-colab
