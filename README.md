@@ -1,4 +1,4 @@
-# Klasifikasi Gambar — Notebook (FER_2023)
+# Klasifikasi Gambar — Notebook (FER_2013)
 
 Deskripsi
  - Notebook untuk tugas *Klasifikasi Gambar* (modul "Belajar Fundamental Deep Learning" — Dicoding). Meliputi pra-pemrosesan, augmentasi, pembangunan model CNN, pelatihan, evaluasi, dan konversi model (SavedModel / TFLite / TFJS).
